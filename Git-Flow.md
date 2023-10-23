@@ -27,11 +27,9 @@ There will be exceptions to these rules, but make sure they are exceptions for a
 
 ## Pull Request Tips
 
-- first `git rebase -i` to squash micro commits like `"fixed css"`, `"actually fixed css"`, `"ugh 3rd trys a charm"` into one
-- don't squash all commits into one before merging, leave them as separate to preserve granular line-by-line git blame
-- merge `dev` (or whatever base branch you're working off) into your own branch periodically, to prevent merge conflicts from snowballing into massive problems later on
+- interactive rebase `git rebase -i` to squash micro commits like `"fixed css"`, `"actually fixed css"`, `"ugh 3rd trys a charm"` together before pushing local branches to remote
+- don't squash other commits, leave them as individual commits whenever you merge PRs (to preserve granular line-by-line git blame)
+- merge `dev` (or whatever base branch you're working off) into your local branch periodically, this helps prevent merge conflicts from snowballing into massive problems later on
 - don't bother fixing merge conflicts in procedurally generated files (e.g. `package-lock.json`, `requirements.lock`, `test_data/example.bin`, etc.), just regenerate them with their respective tools and commit the regenerated output
 
 <img width="634" alt="image" src="https://github.com/Monadical-SAS/oddslingers.poker/assets/511499/c7ac9d11-5579-43e2-b6cb-a5ccc5ea38f2">
-
-- interactive rebase 
